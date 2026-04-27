@@ -1,34 +1,108 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Next.js Starter Structure
 
-## Getting Started
+Este proyecto es una **estructura base en Next.js** diseñada para iniciar aplicaciones web modernas de forma rápida y organizada.
 
-First, run the development server:
+Incluye una configuración inicial lista para desarrollo con buenas prácticas en estructura de carpetas y componentes reutilizables.
+
+---
+
+##  Estructura del proyecto
+
+```bash
+app/
+ ├── layout.tsx        # Layout principal
+ ├── page.tsx          # Página principal
+ ├── globals.css       # Estilos globales
+
+components/
+ ├── navbar/           # Componente de navegación
+ ├── ActiveLink/       # Link activo reutilizable
+
+public/                # Archivos estáticos
+```
+
+---
+
+## Tecnologías utilizadas
+
+* Next.js (App Router)
+* React
+* CSS Modules
+* (Opcional) Tailwind CSS
+
+---
+
+## ▶Instalación y ejecución
+
+Clona el repositorio e instala las dependencias:
+
+```bash
+npm install
+```
+
+Ejecuta el servidor de desarrollo:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre en tu navegador:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+---
 
-## Learn More
+##  Desarrollo
 
-To learn more about Next.js, take a look at the following resources:
+Puedes empezar editando:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+app/page.tsx
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+Los cambios se reflejan automáticamente en el navegador.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+##  Componentes
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+El proyecto incluye componentes reutilizables como:
+
+* **Navbar**: barra de navegación principal
+* **ActiveLink**: manejo de rutas activas
+
+Esto permite escalar fácilmente la aplicación.
+
+---
+
+##  Objetivo
+
+Este proyecto sirve como:
+
+* Base para proyectos en Next.js
+* Plantilla para prácticas o aprendizaje
+* Punto de partida para aplicaciones más complejas
+
+---
+
+##  Despliegue
+
+Puedes desplegar fácilmente en plataformas como:
+
+* Vercel (recomendado)
+* Netlify
+
+---
+
+##  Recursos
+
+* https://nextjs.org/docs
+* https://react.dev
+
+---
+
+## Autor
+
+Desarrollado como parte de aprendizaje en desarrollo web full stack.
